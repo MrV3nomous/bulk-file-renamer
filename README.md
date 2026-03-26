@@ -53,7 +53,7 @@ python -m pip install -r requirements.txt
 Run the script:
 
 ```bash
-python src/renamer.py
+python src/bulkfilerenamer.py
 ```
 
 You’ll be prompted for:
